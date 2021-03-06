@@ -1,0 +1,2 @@
+**Grouping mechanism:** Program-wise 
+For the period between 1900-01-01 and 1905-01-01 , the total count of 34 is considered for Vienna Philharmonic. Here each work in a single orchestra event is considered as an entity.
